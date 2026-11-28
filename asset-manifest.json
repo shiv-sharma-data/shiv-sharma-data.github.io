@@ -1,22 +1,22 @@
 {
   "files": {
-    "main.css": "/static/css/main.bdbdb3f1.chunk.css",
-    "main.js": "/static/js/main.e5e7ec44.chunk.js",
-    "main.js.map": "/static/js/main.e5e7ec44.chunk.js.map",
+    "main.css": "/static/css/main.baa9ac93.chunk.css",
+    "main.js": "/static/js/main.020cd6ef.chunk.js",
+    "main.js.map": "/static/js/main.020cd6ef.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.0403a33d.js",
     "runtime-main.js.map": "/static/js/runtime-main.0403a33d.js.map",
-    "static/js/2.ce3bde89.chunk.js": "/static/js/2.ce3bde89.chunk.js",
-    "static/js/2.ce3bde89.chunk.js.map": "/static/js/2.ce3bde89.chunk.js.map",
+    "static/js/2.3f1220d7.chunk.js": "/static/js/2.3f1220d7.chunk.js",
+    "static/js/2.3f1220d7.chunk.js.map": "/static/js/2.3f1220d7.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.18d4f221f68ef0dc67a0177d77bbaac4.js": "/precache-manifest.18d4f221f68ef0dc67a0177d77bbaac4.js",
+    "precache-manifest.2c70e9970b65ffa0c0dc39904e4f7bd9.js": "/precache-manifest.2c70e9970b65ffa0c0dc39904e4f7bd9.js",
     "service-worker.js": "/service-worker.js",
-    "static/css/main.bdbdb3f1.chunk.css.map": "/static/css/main.bdbdb3f1.chunk.css.map",
+    "static/css/main.baa9ac93.chunk.css.map": "/static/css/main.baa9ac93.chunk.css.map",
     "static/media/AWARD.svg": "/static/media/AWARD.6a59efc9.svg",
     "static/media/index.css": "/static/media/Montserrat-Regular.ee653992.ttf",
-    "static/media/BRYKEN.svg": "/static/media/BRYKEN.7416ad7e.svg",
+    "static/media/BRYKEN.webp": "/static/media/BRYKEN.3b59ffe9.webp",
     "static/media/CEA.PNG": "/static/media/CEA.c48d000b.PNG",
     "static/media/CORT.PNG": "/static/media/CORT.a4ddb147.PNG",
-    "static/media/LJMU.svg": "/static/media/LJMU.997c1d48.svg",
+    "static/media/LJMU.gif": "/static/media/LJMU.45a5ed20.gif",
     "static/media/NHS.png": "/static/media/NHS.6f8c3a0c.png",
     "static/media/ORG.PNG": "/static/media/ORG.c8e00984.PNG",
     "static/media/TOCE.JPG": "/static/media/TOCE.a76179e7.JPG",
@@ -66,8 +66,8 @@
   },
   "entrypoints": [
     "static/js/runtime-main.0403a33d.js",
-    "static/js/2.ce3bde89.chunk.js",
-    "static/css/main.bdbdb3f1.chunk.css",
-    "static/js/main.e5e7ec44.chunk.js"
+    "static/js/2.3f1220d7.chunk.js",
+    "static/css/main.baa9ac93.chunk.css",
+    "static/js/main.020cd6ef.chunk.js"
   ]
 }

@@ -1,19 +1,19 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "baf22186cb150826ea0337a9ec47e6a7",
+    "revision": "29d079e50cc50b4b4e3620063dc0bac1",
     "url": "/index.html"
   },
   {
-    "revision": "f1a4b3fefa0c863293fe",
-    "url": "/static/css/main.bdbdb3f1.chunk.css"
+    "revision": "2f9f7f042d60b334bdb3",
+    "url": "/static/css/main.baa9ac93.chunk.css"
   },
   {
-    "revision": "9cfd753686c118c99589",
-    "url": "/static/js/2.ce3bde89.chunk.js"
+    "revision": "7d3c66fa398b443dd77a",
+    "url": "/static/js/2.3f1220d7.chunk.js"
   },
   {
-    "revision": "f1a4b3fefa0c863293fe",
-    "url": "/static/js/main.e5e7ec44.chunk.js"
+    "revision": "2f9f7f042d60b334bdb3",
+    "url": "/static/js/main.020cd6ef.chunk.js"
   },
   {
     "revision": "6138eaf4a6c67cbf898e",
@@ -28,8 +28,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/Agustina.21f233e1.woff"
   },
   {
-    "revision": "7416ad7ecbc0cf3313600f2db7a34170",
-    "url": "/static/media/BRYKEN.7416ad7e.svg"
+    "revision": "3b59ffe9c8ed35b198367cf3a2025d84",
+    "url": "/static/media/BRYKEN.3b59ffe9.webp"
   },
   {
     "revision": "c48d000be80ee1807417bbf9e8acba12",
@@ -64,8 +64,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/GoogleSans-Regular.b5c77a6a.ttf"
   },
   {
-    "revision": "997c1d483c86d410f9d4db66273f2fbf",
-    "url": "/static/media/LJMU.997c1d48.svg"
+    "revision": "45a5ed208232bbf0df16898c0dbf66d4",
+    "url": "/static/media/LJMU.45a5ed20.gif"
   },
   {
     "revision": "ee6539921d713482b8ccd4d0d23961bb",
