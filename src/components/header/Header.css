@@ -152,10 +152,10 @@
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(10, 15, 31, 0.72);
+  background: color-mix(in srgb, var(--bg) 72%, transparent);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(139, 92, 246, 0.18);
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 18%, transparent);
 }
 
 .header .logo {
@@ -172,12 +172,12 @@
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: linear-gradient(135deg, #8b5cf6, #22d3ee);
-  color: #0a0f1f;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: var(--on-accent);
   font-family: "Google Sans Bold";
   font-size: 18px;
   letter-spacing: 0.5px;
-  box-shadow: 0 6px 18px rgba(139, 92, 246, 0.45);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 45%, transparent);
 }
 
 .header .logo-name {
@@ -202,7 +202,7 @@
   bottom: 12px;
   height: 2px;
   border-radius: 2px;
-  background: linear-gradient(90deg, #8b5cf6, #22d3ee);
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
 }
 
 .header li a:hover {
@@ -212,7 +212,7 @@
 .header .menu-icon .navicon,
 .header .menu-icon .navicon:before,
 .header .menu-icon .navicon:after {
-  background: #eef1fb;
+  background: var(--text);
 }
 
 .header .menu-btn:checked ~ .menu-icon .navicon {

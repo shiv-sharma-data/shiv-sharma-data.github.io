@@ -195,21 +195,158 @@ export const materialTealTheme = {
   splashBg: "#05505E",
 };
 
-export const auroraTheme = {
-  body: "#0A0F1F",
-  text: "#EEF1FB",
+// ---- Portfolio palettes (preview any with ?palette=<name> in the URL) ----
+const base = {
   expTxtColor: "#000a12",
-  highlight: "#151C36",
   dark: "#05070F",
-  secondaryText: "#A7B1CF",
-  imageHighlight: "#8B5CF6",
-  compImgHighlight: "#28315A",
-  jacketColor: "#22D3EE",
-  headerColor: "#8B5CF677",
-  splashBg: "#0A0F1F",
-  accent: "#8B5CF6",
-  accent2: "#22D3EE",
-  accent3: "#F472B6",
 };
 
-export const chosenTheme = auroraTheme;
+export const palettes = {
+  aurora: {
+    ...base,
+    label: "Aurora (violet + cyan)",
+    body: "#0A0F1F",
+    surface: "#151C36",
+    text: "#EEF1FB",
+    cardText: "#C9D1EA",
+    secondaryText: "#A7B1CF",
+    highlight: "#151C36",
+    imageHighlight: "#8B5CF6",
+    compImgHighlight: "#28315A",
+    jacketColor: "#22D3EE",
+    headerColor: "#8B5CF677",
+    splashBg: "#0A0F1F",
+    accent: "#8B5CF6",
+    accent2: "#22D3EE",
+    accent3: "#F472B6",
+    accentSoft: "#DDD6FE",
+    onAccent: "#0A0F1F",
+  },
+  ember: {
+    ...base,
+    label: "Ember (orange + amber)",
+    body: "#120C0A",
+    surface: "#231713",
+    text: "#FBF1EA",
+    cardText: "#E8D6CB",
+    secondaryText: "#C2A899",
+    highlight: "#231713",
+    imageHighlight: "#F97316",
+    compImgHighlight: "#3A2A23",
+    jacketColor: "#FBBF24",
+    headerColor: "#F9731677",
+    splashBg: "#120C0A",
+    accent: "#F97316",
+    accent2: "#FBBF24",
+    accent3: "#FB7185",
+    accentSoft: "#FED7AA",
+    onAccent: "#120C0A",
+  },
+  emerald: {
+    ...base,
+    label: "Emerald (green + lime)",
+    body: "#05130F",
+    surface: "#0E241D",
+    text: "#ECFDF5",
+    cardText: "#C8E6DA",
+    secondaryText: "#9CC2B4",
+    highlight: "#0E241D",
+    imageHighlight: "#10B981",
+    compImgHighlight: "#1C3A30",
+    jacketColor: "#A3E635",
+    headerColor: "#10B98177",
+    splashBg: "#05130F",
+    accent: "#10B981",
+    accent2: "#A3E635",
+    accent3: "#2DD4BF",
+    accentSoft: "#BBF7D0",
+    onAccent: "#05130F",
+  },
+  gold: {
+    ...base,
+    label: "Midnight Gold (black + gold)",
+    body: "#0B0B0E",
+    surface: "#18171C",
+    text: "#F7F3E8",
+    cardText: "#DCD5C3",
+    secondaryText: "#ABA48F",
+    highlight: "#18171C",
+    imageHighlight: "#D4AF37",
+    compImgHighlight: "#2B2A30",
+    jacketColor: "#F1D58A",
+    headerColor: "#D4AF3777",
+    splashBg: "#0B0B0E",
+    accent: "#D4AF37",
+    accent2: "#F1D58A",
+    accent3: "#E8B4A0",
+    accentSoft: "#F5E6B8",
+    onAccent: "#0B0B0E",
+  },
+  ocean: {
+    ...base,
+    label: "Ocean (blue + sky)",
+    body: "#06121F",
+    surface: "#0F2236",
+    text: "#EAF4FF",
+    cardText: "#C9DCF0",
+    secondaryText: "#9DB4CC",
+    highlight: "#0F2236",
+    imageHighlight: "#3B82F6",
+    compImgHighlight: "#1D3550",
+    jacketColor: "#38BDF8",
+    headerColor: "#3B82F677",
+    splashBg: "#06121F",
+    accent: "#3B82F6",
+    accent2: "#38BDF8",
+    accent3: "#818CF8",
+    accentSoft: "#BFDBFE",
+    onAccent: "#06121F",
+  },
+  porcelain: {
+    ...base,
+    label: "Porcelain (light + indigo)",
+    body: "#F6F7FB",
+    surface: "#FFFFFF",
+    text: "#0F172A",
+    cardText: "#334155",
+    secondaryText: "#5B6478",
+    highlight: "#FFFFFF",
+    imageHighlight: "#6366F1",
+    compImgHighlight: "#E2E5EE",
+    jacketColor: "#EC4899",
+    headerColor: "#6366F155",
+    splashBg: "#F6F7FB",
+    accent: "#6366F1",
+    accent2: "#EC4899",
+    accent3: "#14B8A6",
+    accentSoft: "#4338CA",
+    onAccent: "#FFFFFF",
+  },
+};
+
+export const auroraTheme = palettes.aurora;
+
+function pickTheme() {
+  try {
+    const q = new URLSearchParams(window.location.search).get("palette");
+    if (q && palettes[q]) return palettes[q];
+  } catch (e) {}
+  return palettes.aurora;
+}
+
+export const chosenTheme = pickTheme();
+
+if (typeof document !== "undefined") {
+  const r = document.documentElement.style;
+  const t = chosenTheme;
+  r.setProperty("--bg", t.body);
+  r.setProperty("--surface", t.surface);
+  r.setProperty("--text", t.text);
+  r.setProperty("--card-text", t.cardText);
+  r.setProperty("--secondary", t.secondaryText);
+  r.setProperty("--accent", t.accent);
+  r.setProperty("--accent2", t.accent2);
+  r.setProperty("--accent3", t.accent3);
+  r.setProperty("--accent-soft", t.accentSoft);
+  r.setProperty("--on-accent", t.onAccent);
+}

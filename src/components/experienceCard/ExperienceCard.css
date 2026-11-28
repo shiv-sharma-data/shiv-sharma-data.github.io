@@ -178,7 +178,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
 }
 
 .experience-card-logo {
@@ -193,27 +193,27 @@
 }
 
 .experience-card-company > a {
-  color: #67e8f9 !important;
+  color: var(--accent2) !important;
   font-family: "Google Sans Medium";
 }
 
 .experience-card-company > a:before {
-  background-color: #67e8f9 !important;
+  background-color: var(--accent2) !important;
 }
 
 .experience-card-duration {
   display: inline-block;
   padding: 3px 12px;
   border-radius: 999px;
-  background: rgba(139, 92, 246, 0.18);
-  border: 1px solid rgba(139, 92, 246, 0.4);
-  color: #ddd6fe !important;
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  color: var(--accent-soft) !important;
   font-size: 13px;
 }
 
 .experience-card-location {
   margin-top: 6px !important;
-  color: #a7b1cf !important;
+  color: var(--secondary) !important;
   font-size: 13px;
 }
 
@@ -229,7 +229,7 @@ ul.experience-card-description li {
   padding-left: 22px;
   margin-bottom: 8px;
   line-height: 1.55;
-  color: #c9d1ea;
+  color: var(--card-text);
 }
 
 ul.experience-card-description li::before {
@@ -240,7 +240,7 @@ ul.experience-card-description li::before {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #8b5cf6, #22d3ee);
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
 }
 
 @media (max-width: 768px) {

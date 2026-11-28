@@ -29,6 +29,7 @@ const greeting = {
   highlights: [
     "🏆 Best Paper Award · IARIA 2026",
     "⭐ Finalist · Liverpool Innovation Awards",
+    "🎖️ Finalist · LJMU Vice-Chancellor's Awards",
     "🤝 LJMU × Bryken KTP",
   ],
   emailLink: "mailto:shivamsharma0399@gmail.com",
@@ -531,14 +532,26 @@ const experience = {
           color: "#d4a017",
         },
         {
-          title: "Finalist, Digital Excellence",
-          company: "Liverpool Innovation Awards",
+          title: "Finalist, Digital Excellence Award",
+          company: "Liverpool Innovation Awards, Liverpool City Region",
+          company_url: "https://www.liverpoolcityregion-ca.gov.uk/",
+          logo_path: "AWARD.svg",
+          duration: "2026",
+          location: "Liverpool",
+          description: [
+            "⚡ Selected as a finalist in the Digital Excellence category of the Liverpool Innovation Awards, run by the Liverpool City Region, for the digital transformation work at Bryken Precision.",
+          ],
+          color: "#d4a017",
+        },
+        {
+          title: "Finalist, Vice-Chancellor's Awards",
+          company: "Liverpool John Moores University",
           company_url: "https://www.ljmu.ac.uk/",
           logo_path: "AWARD.svg",
           duration: "2026",
           location: "Liverpool",
           description: [
-            "⚡ Nominated by the Vice-Chancellor of Liverpool John Moores University and selected as a finalist in the Digital Excellence category for the digital transformation work at Bryken Precision.",
+            "⚡ Finalist in the LJMU Vice-Chancellor's Awards, recognising the impact of the LJMU and Bryken Precision Knowledge Transfer Partnership.",
           ],
           color: "#d4a017",
         },

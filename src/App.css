@@ -62,12 +62,14 @@
 
 /* ===================== Aurora theme layer ===================== */
 :root {
-  --accent: #8b5cf6;
-  --accent2: #22d3ee;
-  --accent3: #f472b6;
-  --glass: rgba(21, 28, 54, 0.6);
-  --glass-border: rgba(139, 92, 246, 0.25);
-  --grad: linear-gradient(120deg, #a78bfa 0%, #22d3ee 55%, #f472b6 100%);
+  --glass: color-mix(in srgb, var(--surface) 70%, transparent);
+  --glass-border: color-mix(in srgb, var(--accent) 28%, transparent);
+  --grad: linear-gradient(
+    120deg,
+    var(--accent) 0%,
+    var(--accent2) 55%,
+    var(--accent3) 100%
+  );
 }
 
 html {
@@ -75,28 +77,28 @@ html {
 }
 
 body {
-  background-color: #0a0f1f !important;
+  background-color: var(--on-accent) !important;
   background-image: radial-gradient(
       ellipse 60% 45% at 10% 0%,
-      rgba(139, 92, 246, 0.22),
+      color-mix(in srgb, var(--accent) 22%, transparent),
       transparent 70%
     ),
     radial-gradient(
       ellipse 50% 40% at 95% 15%,
-      rgba(34, 211, 238, 0.16),
+      color-mix(in srgb, var(--accent2) 16%, transparent),
       transparent 70%
     ),
     radial-gradient(
       ellipse 60% 50% at 50% 100%,
-      rgba(244, 114, 182, 0.1),
+      color-mix(in srgb, var(--accent3) 10%, transparent),
       transparent 70%
     ) !important;
   background-attachment: fixed !important;
 }
 
 ::selection {
-  background: rgba(139, 92, 246, 0.45);
-  color: #fff;
+  background: color-mix(in srgb, var(--accent) 45%, transparent);
+  color: var(--text);
 }
 
 /* Gradient headings */
@@ -133,31 +135,31 @@ body {
 
 /* Gradient pill buttons */
 .main-button {
-  background: linear-gradient(120deg, #8b5cf6, #22d3ee) !important;
+  background: linear-gradient(120deg, var(--accent), var(--accent2)) !important;
   border: none !important;
-  color: #0a0f1f !important;
+  color: var(--on-accent) !important;
   font-family: "Google Sans Bold" !important;
   letter-spacing: 0.5px !important;
   border-radius: 999px !important;
-  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.35);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--accent) 35%, transparent);
   transition: transform 0.25s ease, box-shadow 0.25s ease !important;
 }
 
 .main-button:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 32px rgba(34, 211, 238, 0.45);
-  color: #0a0f1f !important;
+  box-shadow: 0 12px 32px color-mix(in srgb, var(--accent2) 45%, transparent);
+  color: var(--on-accent) !important;
 }
 
 .main-button.ghost {
   background: transparent !important;
-  color: #eef1fb !important;
+  color: var(--text) !important;
   box-shadow: inset 0 0 0 1.5px rgba(167, 139, 250, 0.7);
 }
 
 .main-button.ghost:hover {
-  background: rgba(139, 92, 246, 0.15) !important;
-  color: #fff !important;
+  background: color-mix(in srgb, var(--accent) 15%, transparent) !important;
+  color: var(--text);
 }
 
 /* Cards: glass look */
@@ -169,7 +171,7 @@ body {
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border: 1px solid var(--glass-border) !important;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18) !important;
   transition: transform 0.25s ease, border-color 0.25s ease,
     box-shadow 0.25s ease !important;
 }
@@ -178,8 +180,8 @@ body {
 .publication-card-div:hover,
 .repo-card-div:hover {
   transform: translateY(-3px);
-  border-color: rgba(34, 211, 238, 0.55) !important;
-  box-shadow: 0 14px 40px rgba(34, 211, 238, 0.15) !important;
+  border-color: color-mix(in srgb, var(--accent2) 55%, transparent) !important;
+  box-shadow: 0 14px 40px color-mix(in srgb, var(--accent2) 15%, transparent) !important;
 }
 
 /* Skill icons */
@@ -195,10 +197,10 @@ body {
   width: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #0a0f1f;
+  background: var(--bg);
 }
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(#8b5cf6, #22d3ee);
+  background: linear-gradient(var(--accent), var(--accent2));
   border-radius: 10px;
 }
 
@@ -216,5 +218,5 @@ body {
 
 .repo-card-div svg.octicon,
 .repo-name-div svg {
-  fill: #a78bfa !important;
+  fill: var(--accent) !important;
 }
