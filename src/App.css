@@ -242,3 +242,50 @@ body {
   flex-direction: column;
   justify-content: center;
 }
+
+/* Education hero: compact cap + title, degrees pulled up */
+.education-main .heading-div {
+  justify-content: center;
+  align-items: center;
+  gap: 48px;
+  padding: 24px 0 8px 0;
+}
+
+.education-main .heading-div > * {
+  flex: 0 0 auto;
+}
+
+.education-main .heading-img-div {
+  width: 340px;
+}
+
+.education-main .heading-img-div > svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.education-main .heading-text {
+  margin: 0 !important;
+  font-size: 64px;
+}
+
+.education-main #educations {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .education-main .heading-div {
+    gap: 8px;
+    padding-top: 8px;
+  }
+  .education-main .heading-img-div {
+    width: 220px;
+  }
+  .education-main .heading-text {
+    font-size: 40px;
+  }
+  .education-main #educations {
+    margin-top: 0.5rem;
+  }
+}
