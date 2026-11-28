@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/static/css/main.013733a9.chunk.css",
-    "main.js": "/static/js/main.095b2af3.chunk.js",
-    "main.js.map": "/static/js/main.095b2af3.chunk.js.map",
+    "main.js": "/static/js/main.69384e5f.chunk.js",
+    "main.js.map": "/static/js/main.69384e5f.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.0403a33d.js",
     "runtime-main.js.map": "/static/js/runtime-main.0403a33d.js.map",
     "static/js/2.55509e31.chunk.js": "/static/js/2.55509e31.chunk.js",
     "static/js/2.55509e31.chunk.js.map": "/static/js/2.55509e31.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.cf1b8a4ab9aafd71774dc35220b5f576.js": "/precache-manifest.cf1b8a4ab9aafd71774dc35220b5f576.js",
+    "precache-manifest.bf147daf777a197cffd4013c45a8c680.js": "/precache-manifest.bf147daf777a197cffd4013c45a8c680.js",
     "service-worker.js": "/service-worker.js",
     "static/css/main.013733a9.chunk.css.map": "/static/css/main.013733a9.chunk.css.map",
     "static/media/AWARD.svg": "/static/media/AWARD.6a59efc9.svg",
@@ -68,6 +68,6 @@
     "static/js/runtime-main.0403a33d.js",
     "static/js/2.55509e31.chunk.js",
     "static/css/main.013733a9.chunk.css",
-    "static/js/main.095b2af3.chunk.js"
+    "static/js/main.69384e5f.chunk.js"
   ]
 }
