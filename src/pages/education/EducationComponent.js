@@ -29,9 +29,6 @@ class Education extends Component {
                 <h1 className="heading-text" style={{ color: theme.text }}>
                   Education
                 </h1>
-                <h3 className="heading-sub-text" style={{ color: theme.text }}>
-                  Bachelor's and Master's Degrees
-                </h3>
               </div>
             </div>
           </Fade>

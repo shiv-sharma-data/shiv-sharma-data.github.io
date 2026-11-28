@@ -221,3 +221,24 @@ body {
 .repo-name-div svg {
   fill: var(--accent) !important;
 }
+
+/* Education page heading: gold gradient, vertically centred */
+.education-main .heading-text {
+  background: var(--grad);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: grad-shift 8s ease-in-out infinite alternate;
+  line-height: 1.25 !important;
+}
+
+.education-main .heading-div {
+  align-items: center;
+}
+
+.education-main .heading-text-div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
