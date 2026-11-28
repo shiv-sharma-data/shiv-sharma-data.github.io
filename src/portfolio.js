@@ -90,8 +90,33 @@ const skills = {
         "⚡ Identify, analyze, and interpret trends or patterns in complex data sets",
         "⚡ Filter and “clean” data by reviewing computer reports, printouts, and performance indicators to locate and correct code problems.",
         "⚡ Experience of working with Power BI, Advanced Excel, Google data studio and Python projects",
+        "⚡ Manufacturing data: end-to-end Microsoft Fabric environments, WinMan ERP and CIMCO machine monitoring integration, SQL data modelling",
+        "⚡ Machine analysis and monitoring (OEE, utilisation, downtime, cycle times) and Power Apps for shop-floor digitalisation",
+        "⚡ Project management of digital transformation and data projects, from scoping to adoption",
       ],
       softwareSkills: [
+        {
+          skillName: "Microsoft Fabric",
+          fontAwesomeClassname: "thesvg-color:microsoft-fabric",
+          style: {
+            backgroundColor: "transparent",
+          },
+        },
+        {
+          skillName: "Power Apps",
+          fontAwesomeClassname: "arcticons:microsoft-power-apps",
+          style: {
+            backgroundColor: "transparent",
+            color: "#742774",
+          },
+        },
+        {
+          skillName: "SQL",
+          fontAwesomeClassname: "devicon:microsoftsqlserver",
+          style: {
+            backgroundColor: "transparent",
+          },
+        },
         {
           skillName: "PowerBI",
           fontAwesomeClassname: "simple-icons:powerbi",
@@ -398,7 +423,6 @@ const degrees = {
       ],
       website_link: "http://www.theoxfordengg.org/",
     },
-    
   ],
 };
 
@@ -520,21 +544,59 @@ const experience = {
   title: "Experience",
   subtitle: "Work and Internship",
   description:
-    "I have worked with many evolving startups as Data Analyst and Data Engineer. I love organising events and that is why I am also involved with many opensource communities as a representative.",
+    "I work at the intersection of data and manufacturing: building data platforms, machine monitoring and analytics that turn shop-floor data into decisions. Before that I worked with healthcare and evolving startups as a Data Analyst and Data Engineer.",
   header_image_path: "experience.svg",
   sections: [
     {
       title: "Work",
       experiences: [
         {
+          title: "Data & Digital Manufacturing Specialist",
+          company: "Bryken Precision",
+          company_url: "https://www.google.com/search?q=Bryken+Precision",
+          logo_path: "BRYKEN.svg",
+          duration: "Jun 2026 - Present",
+          location: "United Kingdom",
+          description: [
+            "⚡ Leading the company's manufacturing data strategy, building on the digital foundations delivered through the LJMU Knowledge Transfer Partnership.",
+            "⚡ Own and run the full Microsoft Fabric environment: lakehouses, dataflows, pipelines and semantic models that unify ERP, machine and quality data into a single source of truth.",
+            "⚡ Integrate WinMan ERP (orders, routings, stock, costing) with CIMCO machine and DNC data using SQL to give end-to-end visibility from quote to dispatch.",
+            "⚡ Deliver Power BI dashboards for production, OEE, utilisation, scrap, on-time delivery and cost, used daily by the shop floor and the leadership team.",
+            "⚡ Build Power Apps for shop-floor data capture, job tracking and quality and downtime reporting, replacing paper and spreadsheet processes.",
+            "⚡ Run machine analysis and monitoring projects: tracking spindle time, cycle times, downtime reasons and bottlenecks across CNC machines to drive continuous improvement.",
+            "⚡ Apply data analytics, including trend analysis, root-cause and capacity analysis, to support scheduling, maintenance and investment decisions.",
+            "⚡ Project-manage digital initiatives end to end: scoping, stakeholder engagement, delivery planning, user training and adoption.",
+          ],
+          color: "#0879bf",
+        },
+        {
+          title: "Data Integration Specialist (KTP Associate)",
+          company: "Liverpool John Moores University",
+          company_url: "https://www.ljmu.ac.uk/",
+          logo_path: "LJMU.svg",
+          duration: "Jun 2024 - Jun 2026",
+          location: "Liverpool",
+          description: [
+            "⚡ KTP Associate on a Knowledge Transfer Partnership between Liverpool John Moores University and Bryken Precision, leading the company's digital transformation in precision manufacturing.",
+            "⚡ Designed and implemented a data integration architecture connecting WinMan ERP, CIMCO machine monitoring and DNC, and production systems into a centralised Microsoft Fabric platform.",
+            "⚡ Built ETL/ELT pipelines and SQL data models to clean, transform and integrate operational, machine and quality data, establishing data governance and data quality standards.",
+            "⚡ Developed real-time and historical Power BI dashboards for machine utilisation, OEE, production performance and KPIs, giving management live visibility of the shop floor.",
+            "⚡ Delivered Power Apps solutions to digitise shop-floor workflows and data capture, improving accuracy and reducing manual entry.",
+            "⚡ Led machine monitoring and analysis projects to identify downtime causes, bottlenecks and capacity constraints, supporting data-driven process improvement.",
+            "⚡ Managed the KTP project plan, milestones and reporting, working with academic supervisors, company directors and Innovate UK.",
+            "⚡ Published research on digitalisation in manufacturing, winning the Best Paper Award at an IARIA conference in Nice, France (2026).",
+          ],
+          color: "#0879bf",
+        },
+        {
           title: "Data Administrator",
           company: "NHS Liverpool CCG",
           company_url: "https://www.cheshireandmerseyside.nhs.uk/",
           logo_path: "NHS.png",
-          duration: "Jan 2024 - Present",
+          duration: "Jan 2024 - Jun 2024",
           location: "Liverpool",
           description: [
-            "⚡ Proficiently involved in clinical coding, screening medical letters, and ensuring accurate data entry for GP attention.", 
+            "⚡ Proficiently involved in clinical coding, screening medical letters, and ensuring accurate data entry for GP attention.",
             "⚡ Actively contributing to the development of Encoder Software at NHS for efficient medical information encoding.",
             "⚡ Driving enhanced patient care by strategically spearheading initiatives for growth in the healthcare technology sector through effective utilisation of EMIS software and patient administration systems.",
             "⚡ Orchestrating streamlined processes for medicines management, optimizing healthcare workflows, ensuring accuracy, and enhancing patient care.",
@@ -544,7 +606,6 @@ const experience = {
             "⚡ Playing a pivotal role in advancing research and life sciences initiatives, aligning technology solutions with healthcare innovation.",
           ],
           color: "#0879bf",
-          
         },
         {
           title: "Data Analyst",
@@ -553,8 +614,8 @@ const experience = {
           logo_path: "logo.png",
           duration: "Sept 2021 - Dec 2023",
           location: "Remote",
-          description:[
-            "⚡ Led the end-to-end development of multiple distinct and high-quality Power BI dashboards such as Commercial, KPI, Sustainability,Schedule, Design Horizon, Change Management etc catering to stakeholder requirements gathering, development, deployment, and maintenance and streamlined the process to automate on periodic basis.", 
+          description: [
+            "⚡ Led the end-to-end development of multiple distinct and high-quality Power BI dashboards such as Commercial, KPI, Sustainability,Schedule, Design Horizon, Change Management etc catering to stakeholder requirements gathering, development, deployment, and maintenance and streamlined the process to automate on periodic basis.",
             "⚡ Spearheaded the introduction of PowerBI into the company's analytics workflow, driving a 30% increase in the speed of deriving actionable insights from various datasets.",
             "⚡ My proficiency in advanced Excel functions and data modeling techniques has streamlined the data preparation process. This includes using PivotTables and VLOOKUP formulae to manipulate and structure data for analysis",
             "⚡ Utilised PowerBI's Power Query and advanced SQL scripting to aggregate, clean, and transform raw data from Merasha's multiple business units, resulting in a unified and reliable source of truth..",
@@ -562,22 +623,18 @@ const experience = {
             "⚡ Conducted deep-dive analyses on market trends, customer preferences, and competitive positioning,assisting Merasha's marketing and sales teams in refining their strategies, leading to a 20% growth in quarterly revenue",
             "⚡ Organised regular training sessions for Merasha team members, boosting company-wide proficiency with PowerBI by 50% and ensuring sustainable, long-term adoption of data-driven practices.",
             "⚡ contributed to the expansion of the company's portfolio through innovative ventures like Anveet Arts, showcasing a commitment in the industry during 1 year and 6 months of employment. ",
-
           ],
           color: "#0879bf",
         },
         {
-          title: "Data Analyst Trainee",
+          title: "Junior Software Developer",
           company: "Cortex Solution",
           company_url: "https://www.cortexsolutions.in/",
           logo_path: "CORT.PNG",
           duration: "Aug 2020 - July 2021",
           location: "Mumbai, Maharastra",
-          description:[
-            "⚡Developed and maintained databases within MySQL and PostgreSQL servers, performed data-oriented operations such as ETL Data Processing, Transformation & Visualization.",
-            "⚡Used Power BI to identify, analyse and interpret patterns and trends in complex data sets that could be helpful for diagnosis and Prediction of future trends.",
-            "⚡Prepared final analysis reports using Power BI for stakeholders to understand various data analysis steps,helping them to take important decisions based on various facts and trends.",
-            "⚡Successfully implemented client-based data analysis with little or no help within budget and on time. ",
+          description: [
+            "⚡Developed and maintained high-performance Cortex platforms for diverse clientele, incorporating custom PHP, JavaScript, and JSON functionalities. Collaborated with cross-functional teams to optimize Cortex solutions, integrating third-party APIs and ensuring seamless user experiences. Provided technical support, troubleshooting, and implemented SEO strategies for WordPress websites, enhancing functionality and user engagement..",
           ],
           color: "#0879bf",
         },
@@ -588,14 +645,14 @@ const experience = {
           logo_path: "ORG.PNG",
           duration: "March 2020 - May 2020",
           location: "New Delhi, Delhi",
-          description:[
+          description: [
             "⚡Worked as a web scrapping-focused Data Engineer; was responsible for extracting and ingesting data from equestrian business website throughout in India using web crawling tools.",
             "⚡Developed scalable code using python programming language.",
             "⚡Used different techniques and tools for crawling, extracting, and processing data (e.g., Scrapy, Pandas,MapReduce, SQL, etc).",
             "⚡Worked with version control, open-source practices, and code review.",
             "⚡Developed an application designed to display archived web content.",
           ],
-            
+
           color: "#9b1578",
         },
       ],
@@ -610,7 +667,7 @@ const experience = {
           logo_path: "CEA.PNG",
           duration: "Oct 2019 - Nov 2019",
           location: "New Delhi, Delhi",
-          description:[
+          description: [
             "Worked under the Chief Engineer of CEA on their ongoing project, Technical Standards for Communication in PowerSystems.",
             "Specified users and user access levels for each database segment.",
             "Coordinated with project teams on database development timelines.",
@@ -618,6 +675,35 @@ const experience = {
             "Provided support and assistance to the operations team in the design, development, testing, tuning, and implementation stages of enterprise applications and system.",
           ],
           color: "#000000",
+        },
+      ],
+    },
+    {
+      title: "Awards & Recognition",
+      experiences: [
+        {
+          title: "Best Paper Award",
+          company: "IARIA Conference, Nice, France",
+          company_url: "https://www.iaria.org/conferences.html",
+          logo_path: "AWARD.svg",
+          duration: "2026",
+          location: "Nice, France",
+          description: [
+            "⚡ Awarded Best Paper for research on digitalisation in manufacturing, drawn from the LJMU and Bryken Precision Knowledge Transfer Partnership.",
+          ],
+          color: "#d4a017",
+        },
+        {
+          title: "Finalist, Digital Excellence",
+          company: "Liverpool Innovation Awards",
+          company_url: "https://www.ljmu.ac.uk/",
+          logo_path: "AWARD.svg",
+          duration: "2026",
+          location: "Liverpool",
+          description: [
+            "⚡ Nominated by the Vice-Chancellor of Liverpool John Moores University and selected as a finalist in the Digital Excellence category for the digital transformation work at Bryken Precision.",
+          ],
+          color: "#d4a017",
         },
       ],
     },
@@ -641,6 +727,14 @@ const publicationsHeader = {
 
 const publications = {
   data: [
+    {
+      id: "iaria-2026-digitalisation-manufacturing",
+      name: "Digitalisation in Manufacturing 🏆 Best Paper Award",
+      createdAt: "2026",
+      description:
+        "Research paper on digitalisation in manufacturing, based on a Knowledge Transfer Partnership between Liverpool John Moores University and Bryken Precision. Presented at an IARIA conference in Nice, France, and awarded Best Paper.",
+      url: "https://www.iaria.org/conferences.html",
+    },
     // {
     //   id: "MDEwOlJlcG9zaXRvcnkyNDU0NjcyNzQ=",
     //   name: "Artificial Intelligence Paper",
