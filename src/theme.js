@@ -331,7 +331,7 @@ function pickTheme() {
     const q = new URLSearchParams(window.location.search).get("palette");
     if (q && palettes[q]) return palettes[q];
   } catch (e) {}
-  return palettes.aurora;
+  return palettes.gold;
 }
 
 export const chosenTheme = pickTheme();
