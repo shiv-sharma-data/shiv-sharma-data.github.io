@@ -223,14 +223,6 @@ const competitiveSites = {
     //   },
     //   profileLink: "https://www.hackerearth.com/@ashutosh391",
     // },
-    {
-      siteName: "Kaggle",
-      iconifyClassname: "simple-icons:kaggle",
-      style: {
-        color: "#20BEFF",
-      },
-      profileLink: "https://www.kaggle.com/sgsshar5",
-    },
   ],
 };
 
