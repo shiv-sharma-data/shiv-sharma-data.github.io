@@ -154,7 +154,8 @@ body {
 .main-button.ghost {
   background: transparent !important;
   color: var(--text) !important;
-  box-shadow: inset 0 0 0 1.5px rgba(167, 139, 250, 0.7);
+  box-shadow: inset 0 0 0 1.5px
+    color-mix(in srgb, var(--accent) 70%, transparent);
 }
 
 .main-button.ghost:hover {
