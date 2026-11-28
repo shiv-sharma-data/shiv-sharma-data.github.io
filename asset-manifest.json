@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/static/css/main.6c1f908d.chunk.css",
+    "main.css": "/static/css/main.1c967e56.chunk.css",
     "main.js": "/static/js/main.edf7d39b.chunk.js",
     "main.js.map": "/static/js/main.edf7d39b.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.0403a33d.js",
@@ -8,9 +8,9 @@
     "static/js/2.55509e31.chunk.js": "/static/js/2.55509e31.chunk.js",
     "static/js/2.55509e31.chunk.js.map": "/static/js/2.55509e31.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.3692a33458f41801ad1d3fa1bc64ecce.js": "/precache-manifest.3692a33458f41801ad1d3fa1bc64ecce.js",
+    "precache-manifest.d6db5c9b0640932423dc70342a6e5df1.js": "/precache-manifest.d6db5c9b0640932423dc70342a6e5df1.js",
     "service-worker.js": "/service-worker.js",
-    "static/css/main.6c1f908d.chunk.css.map": "/static/css/main.6c1f908d.chunk.css.map",
+    "static/css/main.1c967e56.chunk.css.map": "/static/css/main.1c967e56.chunk.css.map",
     "static/media/AWARD.svg": "/static/media/AWARD.6a59efc9.svg",
     "static/media/index.css": "/static/media/Montserrat-Regular.ee653992.ttf",
     "static/media/BRYKEN.webp": "/static/media/BRYKEN.3b59ffe9.webp",
@@ -67,7 +67,7 @@
   "entrypoints": [
     "static/js/runtime-main.0403a33d.js",
     "static/js/2.55509e31.chunk.js",
-    "static/css/main.6c1f908d.chunk.css",
+    "static/css/main.1c967e56.chunk.css",
     "static/js/main.edf7d39b.chunk.js"
   ]
 }
