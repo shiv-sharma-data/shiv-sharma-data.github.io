@@ -14,11 +14,12 @@ export default function Greeting(props) {
         <div className="greeting-main">
           <div className="greeting-text-div">
             <div>
-              <h1 className="greeting-text" style={{ color: theme.text }}>
-                {greeting.title}
-              </h1>
-              <h2 className="greeting-nickname" style={{ color: theme.text }}>
-                ( {greeting.nickname} )
+              <span className="greeting-eyebrow">
+                <span className="greeting-dot" /> {greeting.availability}
+              </span>
+              <h1 className="greeting-text">{greeting.title}</h1>
+              <h2 className="greeting-role" style={{ color: theme.text }}>
+                {greeting.role}
               </h2>
               <p
                 className="greeting-text-p subTitle"
@@ -26,27 +27,26 @@ export default function Greeting(props) {
               >
                 {greeting.subTitle}
               </p>
+              <div className="greeting-badges">
+                {greeting.highlights.map((h) => (
+                  <span className="greeting-badge" key={h}>
+                    {h}
+                  </span>
+                ))}
+              </div>
               <SocialMedia theme={theme} />
-              <div className="portfolio-repo-btn-div">
+              <div className="button-greeting-div">
+                <Button text="Get in touch" href={greeting.emailLink} />
                 <Button
-                  text="⭐ Star Me On Github"
-                  newTab={true}
-                  href={greeting.portfolio_repository}
-                  theme={theme}
-                  className="portfolio-repo-btn"
+                  text="View experience"
+                  href="#/experience"
+                  variant="ghost"
                 />
               </div>
-              {/* <div className="button-greeting-div">
-              <Button text="Contact me" href="#contact" />
-              <Button text="See my resume" newTab={true} href={greeting.resumeLink} />
-            </div> */}
             </div>
           </div>
           <div className="greeting-image-div">
-            {/* <img
-							alt="saad sitting on table"
-							src={require("../../assests/images/feelingProud.svg")}
-						></img> */}
+            <div className="greeting-image-glow" />
             <FeelingProud theme={theme} />
           </div>
         </div>

@@ -195,4 +195,21 @@ export const materialTealTheme = {
   splashBg: "#05505E",
 };
 
-export const chosenTheme = blueTheme;
+export const auroraTheme = {
+  body: "#0A0F1F",
+  text: "#EEF1FB",
+  expTxtColor: "#000a12",
+  highlight: "#151C36",
+  dark: "#05070F",
+  secondaryText: "#A7B1CF",
+  imageHighlight: "#8B5CF6",
+  compImgHighlight: "#28315A",
+  jacketColor: "#22D3EE",
+  headerColor: "#8B5CF677",
+  splashBg: "#0A0F1F",
+  accent: "#8B5CF6",
+  accent2: "#22D3EE",
+  accent3: "#F472B6",
+};
+
+export const chosenTheme = auroraTheme;

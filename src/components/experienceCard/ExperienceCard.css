@@ -160,3 +160,97 @@
     text-align: justify;
   }
 }
+
+/* ===== Aurora experience card ===== */
+.experience-card {
+  padding: 14px 10px;
+  border-radius: 16px !important;
+}
+
+.experience-card-logo-div {
+  flex: 0 0 auto;
+  width: 132px;
+  height: 72px;
+  margin: 14px !important;
+  padding: 10px;
+  border-radius: 12px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+.experience-card-logo {
+  width: 100% !important;
+  height: 100%;
+  object-fit: contain;
+}
+
+.experience-card-title {
+  font-family: "Google Sans Bold" !important;
+  font-size: 21px;
+}
+
+.experience-card-company > a {
+  color: #67e8f9 !important;
+  font-family: "Google Sans Medium";
+}
+
+.experience-card-company > a:before {
+  background-color: #67e8f9 !important;
+}
+
+.experience-card-duration {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: rgba(139, 92, 246, 0.18);
+  border: 1px solid rgba(139, 92, 246, 0.4);
+  color: #ddd6fe !important;
+  font-size: 13px;
+}
+
+.experience-card-location {
+  margin-top: 6px !important;
+  color: #a7b1cf !important;
+  font-size: 13px;
+}
+
+ul.experience-card-description {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 12px;
+  text-align: left !important;
+}
+
+ul.experience-card-description li {
+  position: relative;
+  padding-left: 22px;
+  margin-bottom: 8px;
+  line-height: 1.55;
+  color: #c9d1ea;
+}
+
+ul.experience-card-description li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.6em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8b5cf6, #22d3ee);
+}
+
+@media (max-width: 768px) {
+  .experience-card-logo-div {
+    margin: 14px auto 4px auto !important;
+  }
+  .experience-card-logo {
+    width: 100% !important;
+  }
+  .experience-card-heading-right {
+    text-align: center;
+  }
+}

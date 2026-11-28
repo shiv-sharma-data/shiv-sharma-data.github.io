@@ -8,7 +8,10 @@ class ExperienceAccordion extends Component {
     const theme = this.props.theme;
     return (
       <div className="experience-accord">
-        <Accordion>
+        <Accordion
+          accordion={false}
+          initialState={{ expanded: ["Work", "Awards & Recognition"] }}
+        >
           {this.props.sections.map((section) => {
             return (
               <Panel

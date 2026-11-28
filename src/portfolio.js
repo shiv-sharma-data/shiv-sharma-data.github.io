@@ -7,45 +7,36 @@ const settings = {
 
 //SEO Related settings
 const seo = {
-  title: "Shivam's Portfolio",
+  title: "Shivam Sharma | Data Integration & Digital Manufacturing",
   description:
-    "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
+    "Shivam Sharma: data integration and digital manufacturing specialist building Microsoft Fabric data platforms, machine monitoring and Power BI analytics for precision engineering.",
   og: {
     title: "Shivam Sharma Portfolio",
     type: "website",
-    url: "http://shivamsharma.co.uk/",
+    url: "https://sgsshar5.github.io/",
   },
 };
 
 //Home Page
 const greeting = {
   title: "Shivam Sharma",
-  logo_name: "ShivamSharma",
+  logo_name: "Shivam Sharma",
   nickname: "Shivam",
+  availability: "Data & Digital Manufacturing · Liverpool, UK",
+  role: "Data Integration & Digital Manufacturing Specialist",
   subTitle:
-    "I thoroughly enjoy finding the hidden stories within big data sets (trillions of rows). I thrive in the discovery process, am driven to create proprietary analytical outputs, and love communicating the results in a story that everyone can understand.",
-  resumeLink:
-    "https://drive.google.com/file/d/1IGC0zJ7HR0h7CG4sma5y6oEoByhTcP2b/view?usp=share_link",
+    "I turn shop-floor and business data into decisions, building Microsoft Fabric data platforms, machine monitoring and Power BI analytics that drive digital transformation in precision engineering.",
+  highlights: [
+    "🏆 Best Paper Award · IARIA 2026",
+    "⭐ Finalist · Liverpool Innovation Awards",
+    "🤝 LJMU × Bryken KTP",
+  ],
+  emailLink: "mailto:shivamsharma0399@gmail.com",
   portfolio_repository: "https://github.com/sgsshar5/sgsshar5.github.io",
   githubProfile: "https://github.com/sgsshar5",
 };
 
 const socialMediaLinks = [
-  /* Your Social Media Link */
-  // github: "https://github.com/sgsshar5",
-  // linkedin: "https://www.linkedin.com/in/shivam-sharma-1a40b0197/",
-  // gmail: "shivamsharma0399@gmail.com",
-  // gitlab: "https://gitlab.com/sgsshar5",
-  // facebook: "https://www.facebook.com/profile.php?id=100002792745452",
-  // twitter: "https://twitter.com/shivams48553440",
-  // instagram: "https://www.instagram.com/shivams007/"
-
-  {
-    name: "Github",
-    link: "https://github.com/sgsshar5",
-    fontAwesomeIcon: "fa-github", // Reference https://fontawesome.com/icons/github?style=brands
-    backgroundColor: "#181717", // Reference https://simpleicons.org/?q=github
-  },
   {
     name: "LinkedIn",
     link: "https://www.linkedin.com/in/shivam-sharma-1a40b0197/",
@@ -53,46 +44,30 @@ const socialMediaLinks = [
     backgroundColor: "#0077B5", // Reference https://simpleicons.org/?q=linkedin
   },
   {
-    name: "Gmail",
+    name: "Github",
+    link: "https://github.com/sgsshar5",
+    fontAwesomeIcon: "fa-github", // Reference https://fontawesome.com/icons/github?style=brands
+    backgroundColor: "#181717", // Reference https://simpleicons.org/?q=github
+  },
+  {
+    name: "Email",
     link: "mailto:shivamsharma0399@gmail.com",
     fontAwesomeIcon: "fa-google", // Reference https://fontawesome.com/icons/google?style=brands
     backgroundColor: "#D14836", // Reference https://simpleicons.org/?q=gmail
-  },
-  {
-    name: "Twitter",
-    link: "https://twitter.com/shivams48553440",
-    fontAwesomeIcon: "fa-twitter", // Reference https://fontawesome.com/icons/twitter?style=brands
-    backgroundColor: "#1DA1F2", // Reference https://simpleicons.org/?q=twitter
-  },
-  {
-    name: "Facebook",
-    link: "https://www.facebook.com/profile.php?id=100002792745452",
-    fontAwesomeIcon: "fa-facebook-f", // Reference https://fontawesome.com/icons/facebook-f?style=brands
-    backgroundColor: "#1877F2", // Reference https://simpleicons.org/?q=facebook
-  },
-  {
-    name: "Instagram",
-    link: "https://www.instagram.com/shivams007/`",
-    fontAwesomeIcon: "fa-instagram", // Reference https://fontawesome.com/icons/instagram?style=brands
-    backgroundColor: "#E4405F", // Reference https://simpleicons.org/?q=instagram
   },
 ];
 
 const skills = {
   data: [
     {
-      title: "Data Analytics",
+      title: "Data Engineering & Analytics",
       fileName: "DataScienceImg",
       skills: [
-        "⚡ Interpret data, analyze results using statistical techniques and provide ongoing reports.",
-        "⚡ Develop and implement databases, data collection systems, data analytics and other strategies that optimize statistical efficiency and quality.",
-        "⚡ Acquire data from primary or secondary data sources and maintain databases/data systems",
-        "⚡ Identify, analyze, and interpret trends or patterns in complex data sets",
-        "⚡ Filter and “clean” data by reviewing computer reports, printouts, and performance indicators to locate and correct code problems.",
-        "⚡ Experience of working with Power BI, Advanced Excel, Google data studio and Python projects",
-        "⚡ Manufacturing data: end-to-end Microsoft Fabric environments, WinMan ERP and CIMCO machine monitoring integration, SQL data modelling",
-        "⚡ Machine analysis and monitoring (OEE, utilisation, downtime, cycle times) and Power Apps for shop-floor digitalisation",
-        "⚡ Project management of digital transformation and data projects, from scoping to adoption",
+        "⚡ Design and run end-to-end Microsoft Fabric environments: lakehouses, pipelines, dataflows and semantic models",
+        "⚡ Integrate ERP, machine and quality data with SQL into a single, governed source of truth",
+        "⚡ Build Power BI dashboards for KPIs, OEE, utilisation, scrap and on-time delivery that teams use every day",
+        "⚡ Clean, model and analyse complex datasets with SQL, Python and Excel to find trends, root causes and opportunities",
+        "⚡ Communicate insights as clear stories for both the shop floor and the boardroom",
       ],
       softwareSkills: [
         {
@@ -103,11 +78,10 @@ const skills = {
           },
         },
         {
-          skillName: "Power Apps",
-          fontAwesomeClassname: "arcticons:microsoft-power-apps",
+          skillName: "Power BI",
+          fontAwesomeClassname: "logos:microsoft-power-bi",
           style: {
             backgroundColor: "transparent",
-            color: "#742774",
           },
         },
         {
@@ -118,227 +92,89 @@ const skills = {
           },
         },
         {
-          skillName: "PowerBI",
-          fontAwesomeClassname: "simple-icons:powerbi",
-          style: {
-            backgroundColor: "transparent",
-            color: "#F2C811",
-          },
-        },
-        {
-          skillName: "R",
-          fontAwesomeClassname: "simple-icons:r",
-          style: {
-            backgroundColor: "white",
-            color: "#276DC3",
-          },
-        },
-        {
-          skillName: "PyTorch",
-          fontAwesomeClassname: "logos-pytorch",
-          style: {
-            backgroundColor: "transparent",
-          },
-        },
-        {
           skillName: "Python",
-          fontAwesomeClassname: "ion-logo-python",
+          fontAwesomeClassname: "logos:python",
           style: {
             backgroundColor: "transparent",
-            color: "#3776AB",
           },
         },
-      ],
-    },
-    // {
-    //   title: "Full Stack Development",
-    //   fileName: "FullStackImg",
-    //   skills: [
-    //     "⚡ Building responsive website front end using React-Redux",
-    //     "⚡ Developing mobile applications using Flutter, React Native and solo android apps using Kotlin",
-    //     "⚡ Creating application backend in Node, Express & Flask",
-    //   ],
-    //   softwareSkills: [
-    //     {
-    //       skillName: "HTML5",
-    //       fontAwesomeClassname: "simple-icons:html5",
-    //       style: {
-    //         color: "#E34F26",
-    //       },
-    //     },
-    //     {
-    //       skillName: "CSS3",
-    //       fontAwesomeClassname: "fa-css3",
-    //       style: {
-    //         color: "#1572B6",
-    //       },
-    //     },
-    //     {
-    //       skillName: "Sass",
-    //       fontAwesomeClassname: "simple-icons:sass",
-    //       style: {
-    //         color: "#CC6699",
-    //       },
-    //     },
-    //     {
-    //       skillName: "JavaScript",
-    //       fontAwesomeClassname: "simple-icons:javascript",
-    //       style: {
-    //         backgroundColor: "#000000",
-    //         color: "#F7DF1E",
-    //       },
-    //     },
-    //     {
-    //       skillName: "ReactJS",
-    //       fontAwesomeClassname: "simple-icons:react",
-    //       style: {
-    //         color: "#61DAFB",
-    //       },
-    //     },
-    //     {
-    //       skillName: "NodeJS",
-    //       fontAwesomeClassname: "simple-icons:node-dot-js",
-    //       style: {
-    //         color: "#339933",
-    //       },
-    //     },
-    //     {
-    //       skillName: "NPM",
-    //       fontAwesomeClassname: "simple-icons:npm",
-    //       style: {
-    //         color: "#CB3837",
-    //       },
-    //     },
-    //     {
-    //       skillName: "Yarn",
-    //       fontAwesomeClassname: "simple-icons:yarn",
-    //       style: {
-    //         color: "#2C8EBB",
-    //       },
-    //     },
-    //     {
-    //       skillName: "Gatsby",
-    //       fontAwesomeClassname: "simple-icons:gatsby",
-    //       style: {
-    //         color: "#663399",
-    //       },
-    //     },
-    //     {
-    //       skillName: "Flutter",
-    //       fontAwesomeClassname: "simple-icons:flutter",
-    //       style: {
-    //         color: "#02569B",
-    //       },
-    //     },
-    //   ],
-    // },
-    {
-      title: "Cloud Infra-Architecture",
-      fileName: "CloudInfraImg",
-      skills: [
-        "⚡ Experience working on multiple cloud platforms",
-        "⚡ Hosting and maintaining websites on virtual machine instances along with integration of databases",
-        "⚡ Deploying deep learning models on cloud to use on mobile devices",
-        "⚡ Setting up streaming jobs from DB to Server AWS",
-      ],
-      softwareSkills: [
-        // {
-        //   skillName: "GCP",
-        //   fontAwesomeClassname: "simple-icons:googlecloud",
-        //   style: {
-        //     color: "#4285F4",
-        //   },
-        // },
         {
-          skillName: "AWS",
-          fontAwesomeClassname: "simple-icons:amazonaws",
+          skillName: "Excel",
+          fontAwesomeClassname: "vscode-icons:file-type-excel",
           style: {
-            color: "#FF9900",
+            backgroundColor: "transparent",
           },
         },
         {
           skillName: "Azure",
-          fontAwesomeClassname: "simple-icons:microsoftazure",
+          fontAwesomeClassname: "logos:microsoft-azure",
           style: {
-            color: "#0089D6",
+            backgroundColor: "transparent",
           },
         },
-        // {
-        //   skillName: "Firebase",
-        //   fontAwesomeClassname: "simple-icons:firebase",
-        //   style: {
-        //     color: "#FFCA28",
-        //   },
-        // },
-        // {
-        //   skillName: "PostgreSQL",
-        //   fontAwesomeClassname: "simple-icons:postgresql",
-        //   style: {
-        //     color: "#336791",
-        //   },
-        // },
-        {
-          skillName: "MongoDB",
-          fontAwesomeClassname: "simple-icons:mongodb",
-          style: {
-            color: "#47A248",
-          },
-        },
-        // {
-        //   skillName: "Docker",
-        //   fontAwesomeClassname: "simple-icons:docker",
-        //   style: {
-        //     color: "#1488C6",
-        //   },
-        // },
-        // {
-        //   skillName: "Kubernetes",
-        //   fontAwesomeClassname: "simple-icons:kubernetes",
-        //   style: {
-        //     color: "#326CE5",
-        //   },
-        // },
       ],
     },
-    // {
-    //   title: "UI/UX Design",
-    //   fileName: "DesignImg",
-    //   skills: [
-    //     "⚡ Designing highly attractive user interface for mobile and web applications",
-    //     "⚡ Customizing logo designs and building logos from scratch",
-    //     "⚡ Creating the flow of application functionalities to optimize user experience",
-    //   ],
-    //   softwareSkills: [
-    //     {
-    //       skillName: "Adobe XD",
-    //       fontAwesomeClassname: "simple-icons:adobexd",
-    //       style: {
-    //         color: "#FF2BC2",
-    //       },
-    //     },
-    //     {
-    //       skillName: "Figma",
-    //       fontAwesomeClassname: "simple-icons:figma",
-    //       style: {
-    //         color: "#F24E1E",
-    //       },
-    //     },
-    //     {
-    //       skillName: "Adobe Illustrator",
-    //       fontAwesomeClassname: "simple-icons:adobeillustrator",
-    //       style: {
-    //         color: "#FF7C00",
-    //       },
-    //     },
-    //     {
-    //       skillName: "Inkscape",
-    //       fontAwesomeClassname: "simple-icons:inkscape",
-    //       style: {
-    //         color: "#000000",
-    //       },
-    //     },
-    //   ],
-    // },
+    {
+      title: "Digital Manufacturing & Industry 4.0",
+      fileName: "ManufacturingImg",
+      skills: [
+        "⚡ Machine monitoring and analysis with CIMCO: spindle time, cycle times, downtime reasons and bottlenecks across CNC machines",
+        "⚡ WinMan ERP data integration covering orders, routings, stock and costing, for visibility from quote to dispatch",
+        "⚡ Power Apps and Power Automate solutions that replace paper and spreadsheets on the shop floor",
+        "⚡ Data-driven continuous improvement through capacity, scheduling and maintenance analytics",
+        "⚡ Project management of digital transformation: scoping, stakeholder engagement, delivery, training and adoption",
+      ],
+      softwareSkills: [
+        {
+          skillName: "Power Apps",
+          fontAwesomeClassname: "simple-icons:powerapps",
+          style: {
+            backgroundColor: "transparent",
+            color: "#C86FC9",
+          },
+        },
+        {
+          skillName: "Power Automate",
+          fontAwesomeClassname: "simple-icons:powerautomate",
+          style: {
+            backgroundColor: "transparent",
+            color: "#2D8CFF",
+          },
+        },
+        {
+          skillName: "CIMCO Machine Monitoring",
+          fontAwesomeClassname: "mdi:gauge",
+          style: {
+            backgroundColor: "transparent",
+            color: "#22D3EE",
+          },
+        },
+        {
+          skillName: "WinMan ERP",
+          fontAwesomeClassname: "mdi:database-cog",
+          style: {
+            backgroundColor: "transparent",
+            color: "#A78BFA",
+          },
+        },
+        {
+          skillName: "CNC & Industry 4.0",
+          fontAwesomeClassname: "mdi:robot-industrial",
+          style: {
+            backgroundColor: "transparent",
+            color: "#F472B6",
+          },
+        },
+        {
+          skillName: "Project Management",
+          fontAwesomeClassname: "mdi:clipboard-check-outline",
+          style: {
+            backgroundColor: "transparent",
+            color: "#FBBF24",
+          },
+        },
+      ],
+    },
   ],
 };
 
@@ -399,7 +235,7 @@ const competitiveSites = {
 const degrees = {
   degrees: [
     {
-      title: "University of Liverepool",
+      title: "University of Liverpool",
       subtitle: "M.Sc in Big Data Analytics & High Performance Computing",
       logo_path: "UOL.PNG",
       alt_name: "UOL Liverpool, United Kingdom",
@@ -552,9 +388,9 @@ const experience = {
       experiences: [
         {
           title: "Data & Digital Manufacturing Specialist",
-          company: "Bryken Precision",
-          company_url: "https://www.google.com/search?q=Bryken+Precision",
-          logo_path: "BRYKEN.svg",
+          company: "Bryken Precision Engineering",
+          company_url: "https://www.bryken.com/",
+          logo_path: "BRYKEN.webp",
           duration: "Jun 2026 - Present",
           location: "United Kingdom",
           description: [
@@ -573,7 +409,7 @@ const experience = {
           title: "Data Integration Specialist (KTP Associate)",
           company: "Liverpool John Moores University",
           company_url: "https://www.ljmu.ac.uk/",
-          logo_path: "LJMU.svg",
+          logo_path: "LJMU.gif",
           duration: "Jun 2024 - Jun 2026",
           location: "Liverpool",
           description: [
@@ -584,7 +420,7 @@ const experience = {
             "⚡ Delivered Power Apps solutions to digitise shop-floor workflows and data capture, improving accuracy and reducing manual entry.",
             "⚡ Led machine monitoring and analysis projects to identify downtime causes, bottlenecks and capacity constraints, supporting data-driven process improvement.",
             "⚡ Managed the KTP project plan, milestones and reporting, working with academic supervisors, company directors and Innovate UK.",
-            "⚡ Published research on digitalisation in manufacturing, winning the Best Paper Award at an IARIA conference in Nice, France (2026).",
+            '⚡ Published "Driving Digital Transformation in Precision Engineering: A Tooling Management Case Study", winning the Best Paper Award at an IARIA conference in Nice, France (2026).',
           ],
           color: "#0879bf",
         },
@@ -684,12 +520,13 @@ const experience = {
         {
           title: "Best Paper Award",
           company: "IARIA Conference, Nice, France",
-          company_url: "https://www.iaria.org/conferences.html",
+          company_url:
+            "https://www.researchgate.net/publication/413985472_Driving_Digital_Transformation_in_Precision_Engineering_A_Tooling_Management_Case_Study",
           logo_path: "AWARD.svg",
           duration: "2026",
           location: "Nice, France",
           description: [
-            "⚡ Awarded Best Paper for research on digitalisation in manufacturing, drawn from the LJMU and Bryken Precision Knowledge Transfer Partnership.",
+            '⚡ Awarded Best Paper for "Driving Digital Transformation in Precision Engineering: A Tooling Management Case Study", based on the LJMU and Bryken Precision Knowledge Transfer Partnership.',
           ],
           color: "#d4a017",
         },
@@ -714,26 +551,28 @@ const experience = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "My projects makes use of vast variety of latest technology tools. My best experience is to create Data Analytics, Machine Learnings and Artificial Intelligence related projects.",
+    "A selection of my data analytics, machine learning and AI projects, from reinforcement learning experiments to network analysis.",
   avatar_image_path: "projects_image.svg",
 };
 
 const publicationsHeader = {
   title: "Publications",
   description:
-    "I have worked on and published a few research papers and publications of my own.",
+    "Research from my work on digital transformation in precision manufacturing.",
   avatar_image_path: "projects_image.svg",
 };
 
 const publications = {
   data: [
     {
-      id: "iaria-2026-digitalisation-manufacturing",
-      name: "Digitalisation in Manufacturing 🏆 Best Paper Award",
+      id: "iaria-2026-tooling-management",
+      name:
+        "Driving Digital Transformation in Precision Engineering: A Tooling Management Case Study",
       createdAt: "2026",
       description:
-        "Research paper on digitalisation in manufacturing, based on a Knowledge Transfer Partnership between Liverpool John Moores University and Bryken Precision. Presented at an IARIA conference in Nice, France, and awarded Best Paper.",
-      url: "https://www.iaria.org/conferences.html",
+        "🏆 Best Paper Award, IARIA conference, Nice, France. A case study from the LJMU and Bryken Precision Knowledge Transfer Partnership on digitalising tooling management in precision engineering.",
+      url:
+        "https://www.researchgate.net/publication/413985472_Driving_Digital_Transformation_in_Precision_Engineering_A_Tooling_Management_Case_Study",
     },
     // {
     //   id: "MDEwOlJlcG9zaXRvcnkyNDU0NjcyNzQ=",
@@ -781,28 +620,15 @@ const publications = {
 // Contact Page
 const contactPageData = {
   contactSection: {
-    title: "Contact Me",
+    title: "Let's Connect",
     profile_image_path: "shivams.jpg",
     description:
-      "I am available on almost every social media. You can message me, I will reply within 24 hours. I am available on almost every social media. You can message me, and I will reply within 24 hours. I can provide data analyst solutions and data-driven insights, as well as expertise in Power BI, advanced Excel,MS Power Query,and Sql etc.",
+      "Whether it's a data platform, a manufacturing digitalisation project or a collaboration on research, I'd love to hear from you. The quickest way to reach me is by email or LinkedIn, and I usually reply within 24 hours.",
   },
-  blogSection: {
-    title: "Blogs",
-    subtitle:
-      "For individual fundamental empowerment, I like to write powerful lessons that create impact on each of the reader individually to change the core of their character.",
-    link: "https://medium.com/@shivamsharma0399",
-    avatar_image_path: "blogs_image.svg",
-  },
-  addressSection: {
-    title: "Address",
-    subtitle:
-      "14 Hudson Garden, 136 Duke Street, Liverpool, United Kingdom - L1 5BB",
-    avatar_image_path: "address_image.svg",
-    location_map_link: "https://goo.gl/maps/SkRwfnzQrmytDLnV7m",
-  },
-  phoneSection: {
-    title: "",
-    subtitle: "",
+  emailSection: {
+    title: "Email",
+    subtitle: "shivamsharma0399@gmail.com",
+    link: "mailto:shivamsharma0399@gmail.com",
   },
 };
 

@@ -8,7 +8,7 @@ class ExperienceCard extends Component {
     return (
       <div
         className="experience-card"
-        style={{ border: `1px solid ${experience["color"]}` }}
+        style={{ borderLeft: `4px solid ${experience["color"]}` }}
       >
         <div className="experience-card-logo-div">
           <img
@@ -55,12 +55,14 @@ class ExperienceCard extends Component {
               </p>
             </div>
           </div>
-          <p
+          <ul
             className="experience-card-description"
             style={{ color: theme.text }}
           >
-            {experience["description"]}
-          </p>
+            {[].concat(experience["description"]).map((d, i) => (
+              <li key={i}>{d.replace(/^⚡\s*/, "")}</li>
+            ))}
+          </ul>
         </div>
       </div>
     );
