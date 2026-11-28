@@ -13,7 +13,7 @@ const seo = {
   og: {
     title: "Shivam Sharma Portfolio",
     type: "website",
-    url: "https://sgsshar5.github.io/",
+    url: "https://shiv-sharma-data.github.io/",
   },
 };
 
@@ -33,8 +33,9 @@ const greeting = {
     "🤝 LJMU × Bryken KTP",
   ],
   emailLink: "mailto:shivamsharma0399@gmail.com",
-  portfolio_repository: "https://github.com/sgsshar5/sgsshar5.github.io",
-  githubProfile: "https://github.com/sgsshar5",
+  portfolio_repository:
+    "https://github.com/shiv-sharma-data/shiv-sharma-data.github.io",
+  githubProfile: "https://github.com/shiv-sharma-data",
 };
 
 const socialMediaLinks = [
@@ -46,7 +47,7 @@ const socialMediaLinks = [
   },
   {
     name: "Github",
-    link: "https://github.com/sgsshar5",
+    link: "https://github.com/shiv-sharma-data",
     fontAwesomeIcon: "fa-github", // Reference https://fontawesome.com/icons/github?style=brands
     backgroundColor: "#181717", // Reference https://simpleicons.org/?q=github
   },
