@@ -1,6 +1,10 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "99b39eae831d5ff1c97a04bc754d7a19",
+    "revision": "e407c77c69cb8e31a5d9549a531ddc50",
+    "url": "/cnc-fx.js"
+  },
+  {
+    "revision": "69441eb9664723397d741e8fc12ce61f",
     "url": "/index.html"
   },
   {
