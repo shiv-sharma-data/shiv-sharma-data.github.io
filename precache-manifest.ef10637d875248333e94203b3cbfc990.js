@@ -4,7 +4,7 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/cnc-fx.js"
   },
   {
-    "revision": "4d2a194e4271bb4267a13c66fdd8f880",
+    "revision": "7daa0ec6824fbe1682d0b199baa923cb",
     "url": "/index.html"
   },
   {
@@ -16,8 +16,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/js/2.55509e31.chunk.js"
   },
   {
-    "revision": "bc60dfa0bdbc86b591c1",
-    "url": "/static/js/main.8bac1852.chunk.js"
+    "revision": "d5b48847e79d6017cbb0",
+    "url": "/static/js/main.b5bfff8f.chunk.js"
   },
   {
     "revision": "6138eaf4a6c67cbf898e",
@@ -314,5 +314,9 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
     "revision": "d63630893eb8cb64af65f395d393c481",
     "url": "/static/media/ui_ux_design.d6363089.svg"
+  },
+  {
+    "revision": "fa303276904b51aac22a53cebb791d2a",
+    "url": "/static/media/ASHORNE_logo.fa303276.png"
   }
 ]);
