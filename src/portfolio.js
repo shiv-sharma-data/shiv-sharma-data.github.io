@@ -230,7 +230,7 @@ const degrees = {
   degrees: [
     {
       title: "Ashorne Hill Management College",
-      subtitle: "CMI Level 5 in Management & Leadership",
+      subtitle: "Professional Qualification · CMI Level 5 in Management & Leadership",
       logo_path: "ASHORNE_logo.png",
       alt_name: "Ashorne Hill Management College, Warwickshire",
       duration: "Awarded Dec 2024",
