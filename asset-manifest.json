@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/static/css/main.1c967e56.chunk.css",
-    "main.js": "/static/js/main.edf7d39b.chunk.js",
-    "main.js.map": "/static/js/main.edf7d39b.chunk.js.map",
+    "main.css": "/static/css/main.4a25e1d5.chunk.css",
+    "main.js": "/static/js/main.8bac1852.chunk.js",
+    "main.js.map": "/static/js/main.8bac1852.chunk.js.map",
     "runtime-main.js": "/static/js/runtime-main.0403a33d.js",
     "runtime-main.js.map": "/static/js/runtime-main.0403a33d.js.map",
     "static/js/2.55509e31.chunk.js": "/static/js/2.55509e31.chunk.js",
     "static/js/2.55509e31.chunk.js.map": "/static/js/2.55509e31.chunk.js.map",
     "index.html": "/index.html",
-    "precache-manifest.d6db5c9b0640932423dc70342a6e5df1.js": "/precache-manifest.d6db5c9b0640932423dc70342a6e5df1.js",
+    "precache-manifest.f169c968a3358bb61e487a37fdcbf81b.js": "/precache-manifest.f169c968a3358bb61e487a37fdcbf81b.js",
     "service-worker.js": "/service-worker.js",
-    "static/css/main.1c967e56.chunk.css.map": "/static/css/main.1c967e56.chunk.css.map",
+    "static/css/main.4a25e1d5.chunk.css.map": "/static/css/main.4a25e1d5.chunk.css.map",
     "static/media/AWARD.svg": "/static/media/AWARD.6a59efc9.svg",
     "static/media/index.css": "/static/media/Montserrat-Regular.ee653992.ttf",
     "static/media/BRYKEN.webp": "/static/media/BRYKEN.3b59ffe9.webp",
@@ -19,8 +19,8 @@
     "static/media/LJMU.gif": "/static/media/LJMU.45a5ed20.gif",
     "static/media/NHS.png": "/static/media/NHS.6f8c3a0c.png",
     "static/media/ORG.PNG": "/static/media/ORG.c8e00984.PNG",
-    "static/media/TOCE.JPG": "/static/media/TOCE.a76179e7.JPG",
-    "static/media/UOL.PNG": "/static/media/UOL.b32b3f2f.PNG",
+    "static/media/TOCE_logo.png": "/static/media/TOCE_logo.1850ec79.png",
+    "static/media/UOL_logo.png": "/static/media/UOL_logo.13c88050.png",
     "static/media/address_image.svg": "/static/media/address_image.16559172.svg",
     "static/media/animated_ashutosh.png": "/static/media/animated_ashutosh.eaf02c2d.png",
     "static/media/animated_logo.svg": "/static/media/animated_logo.dcd6dee2.svg",
@@ -57,7 +57,7 @@
     "static/media/pwa.png": "/static/media/pwa.71408db7.png",
     "static/media/shiv.jpg": "/static/media/shiv.126871ee.jpg",
     "static/media/shivam.JPEG": "/static/media/shivam.eacf7831.JPEG",
-    "static/media/shivams.jpg": "/static/media/shivams.07cf0a30.jpg",
+    "static/media/shivam_profile.jpg": "/static/media/shivam_profile.bc093775.jpg",
     "static/media/stanford_logo.png": "/static/media/stanford_logo.2c497738.png",
     "static/media/talksCardBack.svg": "/static/media/talksCardBack.6ac91b16.svg",
     "static/media/talksCardBackAlt.svg": "/static/media/talksCardBackAlt.3fa54242.svg",
@@ -67,7 +67,7 @@
   "entrypoints": [
     "static/js/runtime-main.0403a33d.js",
     "static/js/2.55509e31.chunk.js",
-    "static/css/main.1c967e56.chunk.css",
-    "static/js/main.edf7d39b.chunk.js"
+    "static/css/main.4a25e1d5.chunk.css",
+    "static/js/main.8bac1852.chunk.js"
   ]
 }

@@ -4,20 +4,20 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/cnc-fx.js"
   },
   {
-    "revision": "69441eb9664723397d741e8fc12ce61f",
+    "revision": "4d2a194e4271bb4267a13c66fdd8f880",
     "url": "/index.html"
   },
   {
-    "revision": "f7662301012939342de3",
-    "url": "/static/css/main.1c967e56.chunk.css"
+    "revision": "d043502c5e85dcfe8470",
+    "url": "/static/css/main.4a25e1d5.chunk.css"
   },
   {
     "revision": "d321072e7cd5ead904fc",
     "url": "/static/js/2.55509e31.chunk.js"
   },
   {
-    "revision": "f7662301012939342de3",
-    "url": "/static/js/main.edf7d39b.chunk.js"
+    "revision": "bc60dfa0bdbc86b591c1",
+    "url": "/static/js/main.8bac1852.chunk.js"
   },
   {
     "revision": "6138eaf4a6c67cbf898e",
@@ -84,12 +84,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/ORG.c8e00984.PNG"
   },
   {
-    "revision": "a76179e7b118d14f0e50aa66a7d0995f",
-    "url": "/static/media/TOCE.a76179e7.JPG"
+    "revision": "1850ec797f4e93b2fc39d350967f8ccb",
+    "url": "/static/media/TOCE_logo.1850ec79.png"
   },
   {
-    "revision": "b32b3f2f5a389f8ed5e5d884e3693143",
-    "url": "/static/media/UOL.b32b3f2f.PNG"
+    "revision": "13c88050325957076a9f77d13bbc96a1",
+    "url": "/static/media/UOL_logo.13c88050.png"
   },
   {
     "revision": "16559172ca1d4d552390b48f19e102ba",
@@ -292,8 +292,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/static/media/shivam.eacf7831.JPEG"
   },
   {
-    "revision": "07cf0a30f3db08ae9bfd708c3835faa5",
-    "url": "/static/media/shivams.07cf0a30.jpg"
+    "revision": "bc09377537186499c9016eb684ad6376",
+    "url": "/static/media/shivam_profile.bc093775.jpg"
   },
   {
     "revision": "2c497738be3831492aeb6bdc43f19154",
