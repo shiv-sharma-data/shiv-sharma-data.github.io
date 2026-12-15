@@ -231,7 +231,7 @@ const degrees = {
     {
       title: "University of Liverpool",
       subtitle: "MSc in Big Data Analytics & High Performance Computing",
-      logo_path: "UOL.PNG",
+      logo_path: "UOL_logo.png",
       alt_name: "University of Liverpool, United Kingdom",
       duration: "Sep 2021 - Dec 2022",
       descriptions: [
@@ -243,7 +243,7 @@ const degrees = {
     {
       title: "The Oxford College of Engineering",
       subtitle: "BTech in Information Science & Engineering",
-      logo_path: "TOCE.JPG",
+      logo_path: "TOCE_logo.png",
       alt_name: "The Oxford College of Engineering, Bengaluru",
       duration: "Aug 2017 - Jul 2021",
       descriptions: [
@@ -627,7 +627,7 @@ const publications = {
 const contactPageData = {
   contactSection: {
     title: "Let's Connect",
-    profile_image_path: "shivams.jpg",
+    profile_image_path: "shivam_profile.jpg",
     description:
       "Whether it's a data platform, a manufacturing digitalisation project or a collaboration on research, I'd love to hear from you. The quickest way to reach me is by email or LinkedIn, and I usually reply within 24 hours.",
   },

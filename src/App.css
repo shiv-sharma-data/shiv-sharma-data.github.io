@@ -289,3 +289,45 @@ body {
     margin-top: 0.5rem;
   }
 }
+
+/* Education logos: clean white tile so university crests read clearly */
+.degree-card .card-img {
+  width: 200px;
+  height: 200px;
+  flex: 0 0 200px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  border-radius: 20px;
+  background: #ffffff;
+  border: 2px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 8%, transparent),
+    0 14px 34px rgba(0, 0, 0, 0.35);
+}
+
+.degree-card .card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: none !important;
+}
+
+@media (max-width: 768px) {
+  .degree-card .card-img {
+    width: 150px;
+    height: 150px;
+    flex-basis: 150px;
+    padding: 14px;
+  }
+}
+
+/* Contact: professional portrait */
+.contact-profile-img {
+  width: 100%;
+  max-width: 380px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+}
