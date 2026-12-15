@@ -229,6 +229,18 @@ const competitiveSites = {
 const degrees = {
   degrees: [
     {
+      title: "Ashorne Hill Management College",
+      subtitle: "CMI Level 5 in Management & Leadership",
+      logo_path: "ASHORNE_logo.png",
+      alt_name: "Ashorne Hill Management College, Warwickshire",
+      duration: "Awarded Dec 2024",
+      descriptions: [
+        "⚡ Awarded the Chartered Management Institute (CMI) Level 5 qualification in Management & Leadership, delivered at Ashorne Hill Management College.",
+        "⚡ Developed professional skills in leading teams, managing projects and stakeholders, and making data-informed decisions in an organisational setting.",
+      ],
+      website_link: "https://www.ashornehill.co.uk/",
+    },
+    {
       title: "University of Liverpool",
       subtitle: "MSc in Big Data Analytics & High Performance Computing",
       logo_path: "UOL_logo.png",
